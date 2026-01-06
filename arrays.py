@@ -1,0 +1,12 @@
+import array as arr
+array_num = arr.array("i",[1,1,1,2,3,4,5])
+print("original array",array_num)
+print("number of occurences of number in the given array",array_num.count(1))
+array_num.reverse()
+print("Reverse the order of the items",array_num)
+array_float = arr.array("d",[2.5,3.5,4.5])
+print(array_float)
+array_float.append(2.45)
+print(array_float)
+array_num.append(21)
+print(array_num)
